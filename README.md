@@ -15,3 +15,11 @@ The compiled mod, if the build succeeds, will be at `build/libs/gunarmor-1.0.0.j
 
 ## Important
 This package contains source code and build configuration; it is not a compiled or runtime-tested JAR. The supplied source has not been independently verified to compile or work in-game.
+
+## Build automatically on GitHub
+1. Create a new GitHub repository.
+2. Upload the **contents** of this folder to the repository (keep `.github/workflows/build.yml`).
+3. Open the repository's **Actions** tab. The workflow runs on each push; you can also choose **Build GunArmor Mod → Run workflow**.
+4. When the run succeeds, open that workflow run and download the `gunarmor-forge-1.16.5` artifact. It contains the compiled JAR from `build/libs`.
+
+A successful workflow is required before a playable JAR exists. If the build fails, open the failed run and inspect the `Build mod` step's log.

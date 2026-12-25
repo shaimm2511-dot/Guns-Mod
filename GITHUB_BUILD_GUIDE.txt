@@ -1,0 +1,12 @@
+GITHUB BUILD INSTRUCTIONS
+
+1. Create a new repository on GitHub.
+2. Upload all files and folders from this project. Make sure the hidden .github folder is included.
+3. Open the repository's Actions tab.
+4. Select "Build GunArmor Mod" and click "Run workflow", or push a commit to trigger it automatically.
+5. Wait for the workflow to finish.
+6. If successful, open the workflow run and download the artifact named "gunarmor-forge-1.16.5". The artifact contains the compiled JAR.
+
+If it fails, open the failed workflow and copy the error from the "Build mod" step.
+This workflow uses Java 8 and Gradle 6.8.3 for Forge 1.16.5 / Forge 36.2.42.
+A JAR is produced only if the build succeeds.
