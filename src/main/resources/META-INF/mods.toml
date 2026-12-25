@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+[[mods]]
+modId="gunarmor"
+version="1.0"
+displayName="Gun and Armour Mod"
+description="Steel armour, a pistol and bullets."

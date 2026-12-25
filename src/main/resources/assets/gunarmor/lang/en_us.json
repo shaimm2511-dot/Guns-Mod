@@ -1,0 +1,21 @@
+{
+ "item.gunarmor.bullet": "Bullet",
+ "item.gunarmor.pistol": "Pistol",
+ "item.gunarmor.steel_helmet": "Steel Helmet",
+ "item.gunarmor.steel_chestplate": "Steel Chestplate",
+ "item.gunarmor.steel_leggings": "Steel Leggings",
+ "item.gunarmor.steel_boots": "Steel Boots",
+ "itemGroup.gunarmor": "Guns and Armour",
+ "item.gunarmor.smg": "SMG",
+ "item.gunarmor.ak47": "AK Rifle",
+ "item.gunarmor.scar": "SCAR",
+ "item.gunarmor.shotgun": "Shotgun",
+ "item.gunarmor.sniper": "Sniper Rifle",
+ "item.gunarmor.rpg": "RPG",
+ "item.gunarmor.flamethrower": "Flamethrower",
+ "item.gunarmor.shell": "Shotgun Shell",
+ "item.gunarmor.rocket": "Rocket",
+ "item.gunarmor.fuel": "Fuel Canister",
+ "item.gunarmor.silencer": "Silencer",
+ "item.gunarmor.scope": "Scope"
+}

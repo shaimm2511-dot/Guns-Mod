@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["IBI", "I I", "I I"], "key": {"I": {"item": "minecraft:iron_ingot"}, "B": {"item": "minecraft:iron_block"}}, "result": {"item": "gunarmor:steel_leggings", "count": 1}}

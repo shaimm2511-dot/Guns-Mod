@@ -1,0 +1,5 @@
+1. Install JDK 8.
+2. Download the Forge MDK for Minecraft 1.16.5 (36.2.x) from files.minecraftforge.net and unzip it.
+3. Delete the MDK's src folder and copy this src folder in its place.
+4. Open a terminal in that folder. Windows: gradlew build   Mac/Linux: ./gradlew build
+5. Copy the jar from build/libs into your .minecraft/mods folder (Forge 1.16.5 must be installed).
